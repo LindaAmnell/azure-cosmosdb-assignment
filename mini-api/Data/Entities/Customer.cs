@@ -1,8 +1,10 @@
-﻿namespace mini_api.Data.Entities
+﻿using Newtonsoft.Json;
+
+namespace mini_api.Data.Entities
 {
     public class Customer
     {
-
+        [JsonProperty("id")]
         public string Id { get; set; } = Guid.NewGuid().ToString();
 
         public string Name { get; set; } = string.Empty;
