@@ -1,5 +1,6 @@
 using mini_api.Services;
 using mini_api.Data.Entities;
+using mini_api.Endpoints;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -18,8 +19,7 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-
-
+CustomerEndpoints.MapCustomerEndpoints(app);
 
 
 app.Run();

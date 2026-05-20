@@ -87,8 +87,8 @@ namespace mini_api.Services
         {
             var query = _container.GetItemQueryIterator<Customer>(
                 $"SELECT * FROM c " +
-                $"WHERE CONTAINS(c.Name, '{searchTerm}') " +
-                $"OR CONTAINS(c.SalesPerson.Name, '{searchTerm}')"
+                $"WHERE CONTAINS(LOWER(c.Name), LOWER('{searchTerm}')) " +
+                $"OR CONTAINS(LOWER(c.SalesPerson.Name), LOWER('{searchTerm}'))"
             );
 
             var results = new List<Customer>();
