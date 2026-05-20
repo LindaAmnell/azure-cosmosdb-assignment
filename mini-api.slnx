@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CRM.Function/CRM.Function.csproj" />
+  <Project Path="mini-api/mini-api.csproj" />
+</Solution>
