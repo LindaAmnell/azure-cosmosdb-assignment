@@ -8,7 +8,7 @@ namespace mini_api.Data.Entities
         public string Id { get; set; } = Guid.NewGuid().ToString();
 
         public string Name { get; set; } = string.Empty;
-        public string Titile { get; set; } = string.Empty;
+        public string Title { get; set; } = string.Empty;
         public string Phone { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;
         public string Address { get; set; } = string.Empty;
